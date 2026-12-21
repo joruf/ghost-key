@@ -3,7 +3,7 @@
 A simple yet powerful **macro recorder and player** for Linux (X11) and other desktop systems using [pynput](https://pypi.org/project/pynput/).
 It records all mouse and keyboard activity with precise per-event timing, and replays them in real time (or at any adjustable speed).
 
-> The script runs entirely locally – no external servers, no telemetry, no dependencies beyond Python.
+> The script runs entirely locally - no external servers, no telemetry, no dependencies beyond Python.
 
 ---
 
@@ -11,10 +11,10 @@ It records all mouse and keyboard activity with precise per-event timing, and re
 
 - Record all keyboard and mouse actions until you press ESC
 → You can control how mouse movements are stored using -m on|off:
-  • -m on (default) – record all mouse movements with full precision
-  • -m off – compact movements, keeping only the last move before each click or key event 
+  • -m on (default) - record all mouse movements with full precision
+  • -m off - compact movements, keeping only the last move before each click or key event 
 - **Run (play back)** the recorded macro in real-time or at custom speed (`-s`)
-- **JSON-based format** – easy to inspect and edit manually
+- **JSON-based format** - easy to inspect and edit manually
 - **Live countdown overlay** (bottom-right corner, enabled by default)  
   Toggle it using `-d overlay` (default) or disable it with `-d none`
 - **Live countdown overlay** (bottom-right corner) shows remaining runtime
